@@ -1,0 +1,59 @@
+{
+  "schema": "bipu-ori-professor-profile/v0",
+  "handle": "zby",
+  "slug": "zby",
+  "repo": "professor-ori-zby",
+  "source": "open-research-institute-discord-public-mirror",
+  "source_archive": "https://github.com/leo-guinan/ori-discord-beamline-baseline/blob/main/data/public/content/archive.json",
+  "privacy_boundary": "Pseudonymous Discord handle and aggregate activity only; numeric Discord user IDs and raw message text excluded from this repo.",
+  "message_count": 24,
+  "active_days": 16,
+  "first_seen": "2026-05-15T12:07:30.253000+00:00",
+  "last_seen": "2026-07-06T19:00:51.635000+00:00",
+  "top_channels": [
+    {
+      "channel": "general",
+      "messages": 17
+    },
+    {
+      "channel": "⚖️internet-supreme-court",
+      "messages": 2
+    },
+    {
+      "channel": "✍️defenders-log",
+      "messages": 2
+    },
+    {
+      "channel": "🧙🔬ματταθίας-log",
+      "messages": 1
+    },
+    {
+      "channel": "✝️🌅tiantmin-log",
+      "messages": 1
+    },
+    {
+      "channel": "🛠️ori-protocol",
+      "messages": 1
+    }
+  ],
+  "frequent_mentions": [
+    {
+      "handle": "Metasyn",
+      "count": 3
+    },
+    {
+      "handle": "Defender",
+      "count": 2
+    },
+    {
+      "handle": "Kattt",
+      "count": 1
+    },
+    {
+      "handle": "sasenchal",
+      "count": 1
+    }
+  ],
+  "professor_gate": "https://chat.hitchhikersguidetothefuture.com/from/zby?source=ori-discord&campaign=first-month",
+  "generated_at": "2026-07-16T20:21:45.534648+00:00"
+}
